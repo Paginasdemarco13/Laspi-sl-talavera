@@ -1,0 +1,123 @@
+/* DISTRIBUCIONES LASPI S.L. — Hoja de estilos */
+:root {
+  --navy: #082b50;
+  --blue: #1268ad;
+  --blue-bright: #278bd2;
+  --ice: #eaf5fc;
+  --pale: #f5f9fc;
+  --ink: #17324b;
+  --muted: #6b7f91;
+  --white: #fff;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: #fff; font-family: "DM Sans", sans-serif; line-height: 1.65; }
+a { color: inherit; text-decoration: none; }
+.container { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+.site-header { height: 82px; background: #fff; display: flex; align-items: center; position: relative; z-index: 5; border-bottom: 1px solid #eaf0f5; }
+.nav-wrap, nav, .brand { display: flex; align-items: center; }
+.nav-wrap { justify-content: space-between; }
+.brand { gap: 11px; }
+.brand-mark { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 11px; color: #fff; background: var(--blue); font: 800 24px "Manrope", sans-serif; box-shadow: 0 6px 15px #1268ad35; }
+.brand-name { font: 700 11px/1.35 "Manrope", sans-serif; letter-spacing: 1.2px; color: var(--navy); }
+.brand-name strong { color: var(--blue); }
+.brand-name small { display: block; font-size: 9px; letter-spacing: 2.5px; color: #7d91a2; }
+nav { gap: 34px; font-size: 13px; font-weight: 600; color: #496176; }
+nav a:hover, .footer a:hover { color: var(--blue-bright); }
+.nav-contact { padding: 11px 17px; color: var(--blue); border: 1px solid #cfe3f2; border-radius: 5px; }
+.nav-contact span { margin-left: 9px; }
+.hero { min-height: 570px; position: relative; overflow: hidden; color: #fff; background: linear-gradient(112deg, #082b50 0%, #0d477a 58%, #1268ad 100%); display: flex; align-items: center; }
+.hero::after { content: ""; position: absolute; inset: 0; opacity: .14; background-image: linear-gradient(135deg, transparent 48%, #fff 49%, transparent 50%); background-size: 38px 38px; mask-image: linear-gradient(90deg, transparent, #000); }
+.hero-content { position: relative; z-index: 2; padding: 82px 0 75px; }
+.eyebrow, .section-kicker { font-size: 10px; font-weight: 700; letter-spacing: 2.2px; }
+.eyebrow { color: #b7ddf6; display: flex; align-items: center; gap: 12px; }
+.eyebrow-line { width: 28px; height: 2px; background: #64b7ee; }
+h1, h2 { font-family: "Manrope", sans-serif; letter-spacing: -2px; }
+h1 { margin: 23px 0 18px; font-size: clamp(42px, 6vw, 70px); line-height: 1.12; font-weight: 800; }
+h1 span { color: #8ed0ff; }
+.hero-content > p { max-width: 490px; color: #d3e6f4; font-size: 16px; }
+.hero-actions { display: flex; align-items: center; gap: 28px; margin-top: 31px; }
+.button { display: inline-flex; align-items: center; gap: 25px; padding: 14px 21px; border-radius: 4px; font-size: 13px; font-weight: 700; transition: transform .2s, box-shadow .2s; }
+.button:hover { transform: translateY(-2px); box-shadow: 0 10px 24px #001c3530; }
+.button-light { background: #fff; color: var(--navy); }
+.text-link { font-size: 13px; font-weight: 600; color: #e2f2ff; }
+.text-link span { margin-left: 8px; }
+.hero-note { margin-top: 62px; color: #b9d5e9; font-size: 11px; letter-spacing: .3px; }
+.status-dot { display: inline-block; width: 7px; height: 7px; margin-right: 9px; border-radius: 50%; background: #71d7b1; box-shadow: 0 0 0 4px #71d7b126; }
+.hero-shape { position: absolute; border: 1px solid #ffffff20; border-radius: 50%; z-index: 1; }
+.shape-one { width: 510px; height: 510px; right: 7%; top: 4%; box-shadow: 0 0 0 55px #ffffff08, 0 0 0 110px #ffffff06; }
+.shape-two { width: 290px; height: 290px; right: 15%; top: 24%; background: linear-gradient(145deg, #ffffff12, transparent); }
+.hero-side-label { position: absolute; right: 26px; bottom: 35px; writing-mode: vertical-rl; color: #ffffff70; font-size: 9px; letter-spacing: 2px; z-index: 2; }
+.section { padding: 100px 0; }
+.intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; align-items: center; }
+.section-kicker { color: var(--blue); margin-bottom: 22px; }
+h2 { margin: 0; color: var(--navy); font-size: clamp(34px, 4vw, 48px); line-height: 1.18; }
+h2 span { color: var(--blue); }
+.intro-copy { max-width: 490px; color: #63788a; font-size: 15px; }
+.intro-copy strong { color: var(--navy); }
+.inline-link { display: inline-block; margin-top: 12px; color: var(--blue); font-size: 13px; font-weight: 700; border-bottom: 1px solid #9dc9e8; padding-bottom: 5px; }
+.inline-link span { margin-left: 12px; }
+.reviews { background: var(--pale); }
+.reviews-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 42px; }
+.reviews-heading > p { max-width: 300px; margin: 0 0 7px; color: var(--muted); font-size: 14px; }
+.review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.review-card { position: relative; min-height: 235px; padding: 27px 25px 22px; background: #fff; border: 1px solid #e7eef4; border-radius: 7px; box-shadow: 0 8px 26px #17324b08; }
+.quote-mark { color: #a9d8f6; font: 700 48px/1 "Manrope", sans-serif; height: 42px; }
+.review-text { min-height: 47px; margin: 8px 0 22px; color: #28465f; font: 600 16px/1.5 "Manrope", sans-serif; }
+.muted-review { color: #8b9aa7; font: italic 13px "DM Sans", sans-serif; }
+.review-person { display: flex; align-items: center; gap: 11px; }
+.avatar { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: var(--ice); color: var(--blue); font-size: 10px; font-weight: 700; }
+.review-person strong, .review-person small { display: block; }
+.review-person strong { color: var(--navy); font-size: 12px; }
+.review-person small { color: #8293a1; font-size: 10px; }
+.review-date { margin: 14px 0 0 45px; color: #9aa8b3; font-size: 10px; }
+.review-disclaimer { margin: 19px 0 0; color: #8494a2; font-size: 10px; }
+.contact { color: #fff; background: linear-gradient(115deg, #082b50, #105b98); }
+.contact-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 90px; align-items: center; }
+.light-kicker { color: #8ed0ff; }
+.contact h2 { color: #fff; font-size: 52px; }
+.contact-intro p { max-width: 360px; color: #c3d9e9; font-size: 14px; margin: 15px 0 27px; }
+.button-white { background: #fff; color: var(--navy); }
+.contact-details { border-top: 1px solid #ffffff30; }
+.contact-item { min-height: 91px; display: flex; align-items: center; gap: 18px; border-bottom: 1px solid #ffffff30; }
+.contact-icon { width: 39px; height: 39px; flex: 0 0 39px; display: grid; place-items: center; border: 1px solid #ffffff45; border-radius: 50%; color: #9bd5ff; font-size: 18px; }
+.contact-item span:nth-child(2) { flex: 1; }
+.contact-item small, .contact-item strong { display: block; }
+.contact-item small { color: #8db9d9; font-size: 9px; letter-spacing: 1.5px; font-weight: 700; }
+.contact-item strong { color: #fff; font-size: 13px; font-weight: 600; }
+.contact-item b { color: #8ed0ff; font-size: 16px; }
+.footer { padding: 25px 0; background: #061f39; color: #9db1c2; }
+.footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: 10px; }
+.footer-brand .brand-name { color: #fff; }
+.footer-brand .brand-name small { color: #9db1c2; }
+.footer-brand .brand-mark { background: #176eae; }
+.footer a:last-child { color: #c4d9e8; }
+@media (max-width: 760px) {
+  .container { width: min(100% - 36px, 560px); }
+  .site-header { height: 72px; }
+  nav { gap: 14px; font-size: 11px; }
+  nav a:first-child, nav a:nth-child(2) { display: none; }
+  .hero { min-height: 560px; }
+  .hero-content { padding: 75px 0; }
+  .hero-note { margin-top: 48px; }
+  .shape-one { right: -210px; top: 10%; }
+  .shape-two { right: -100px; }
+  .hero-side-label { display: none; }
+  .section { padding: 72px 0; }
+  .intro-grid, .contact-grid { grid-template-columns: 1fr; gap: 30px; }
+  .reviews-heading { display: block; }
+  .reviews-heading > p { margin-top: 18px; }
+  .review-grid { grid-template-columns: 1fr; }
+  .review-card { min-height: 210px; }
+  .contact-grid { gap: 35px; }
+  .contact h2 { font-size: 44px; }
+  .footer-inner { flex-wrap: wrap; }
+  .footer-inner > span { order: 3; width: 100%; }
+}
+@media (max-width: 390px) {
+  .brand-name { font-size: 9px; }
+  .nav-contact { padding: 9px 11px; }
+  h1 { font-size: 39px; }
+  .hero-actions { gap: 18px; }
+  .contact-item strong { font-size: 11px; overflow-wrap: anywhere; }
+}
